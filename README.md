@@ -41,7 +41,7 @@ A Node.js backend API for the Orange Dental webshop, built with Express.js and M
 3. Create a `.env` file in the root directory and add the following environment variables:
    ```env
    PORT=3003
-   MONGO_URL=mongodb://localhost:27017/orange-dental
+   MONGO_URL=mongodb-url-here
    JWT_SECRET=your-jwt-secret
    AWS_ACCESS_KEY_ID=your-aws-access-key
    AWS_SECRET_ACCESS_KEY=your-aws-secret-key
