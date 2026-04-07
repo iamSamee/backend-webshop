@@ -1,0 +1,11 @@
+.env
+.env.*
+node_modules/
+uploads/
+tmp/
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.bak
+*.swp
